@@ -118,7 +118,7 @@ Designed and developed a responsive personal portfolio website to showcase techn
 I'm always interested in connecting with developers, innovators, and technology enthusiasts.
 
 - 📧 **Email:** [lokeshgr30@gmail.com](mailto:lokeshgr30@gmail.com)
-- 💼 **LinkedIn:** Add your LinkedIn profile URL here.
+- 💼 **LinkedIn:** www.linkedin.com/in/lokeshwaran-g-b8953a37a
 - 🌐 **Portfolio:** Coming Soon.
 - 🐙 **GitHub:** [github.com/lokeshgobi](https://github.com/lokeshgobi)
 
